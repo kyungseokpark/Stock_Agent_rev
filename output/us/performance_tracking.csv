@@ -1,4 +1,9 @@
 ﻿run_date,market_region,universe_mode,ticker,name,entry_price,target1_price,target2_price,stop_price,data_quality,liquidity_warning,risk_reward_warning,days_after,tracking_date,close_price,return_pct,max_return_pct,min_return_pct,hit_target1,hit_target2,hit_stop,first_hit,status,next_open_price,next_open_gap_pct
+2026-12-26,us,combined,RVTY,Revvity,158.55,164.82,165.78,154.16,good,,,,,,,,,,,,,,,
+2026-12-26,us,combined,EXPD,Expeditors International,202.91,207.94,212.9,201.71,good,,,,,,,,,,,,,,,
+2026-12-26,us,combined,VRSN,Verisign,342.37,353.19,360.4,329.34,good,,손익비 기준 미달: 0.80 < 1.20,,,,,,,,,,,,,
+2026-12-26,us,combined,LMT,Lockheed Martin,624.79,627.11,639.8,609.15,good,,손익비 기준 미달: 0.14 < 1.20,,,,,,,,,,,,,
+2026-12-26,us,combined,TDY,Teledyne Technologies,667.25,683.78,704.29,660.2,good,,,,,,,,,,,,,,,
 2026-12-25,us,combined,RVTY,Revvity,158.55,164.82,165.78,154.16,good,,,,,,,,,,,,,,,
 2026-12-25,us,combined,EXPD,Expeditors International,202.91,207.94,212.9,201.71,good,,,,,,,,,,,,,,,
 2026-12-25,us,combined,VRSN,Verisign,342.37,353.19,360.4,329.34,good,,손익비 기준 미달: 0.80 < 1.20,,,,,,,,,,,,,
